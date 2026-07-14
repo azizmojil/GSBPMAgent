@@ -1,0 +1,15 @@
+django>=5.2
+djangorestframework
+django-filter
+django-admin-sortable2
+requests
+langchain-core
+langgraph
+langgraph-checkpoint-sqlite==3.1.0
+transformers
+torch
+accelerate
+bitsandbytes
+huggingface-hub
+llama-cpp-python
+python-dotenv

@@ -1,0 +1,10 @@
+[
+  {"action": "Specify needs", "expected_phase": 1},
+  {"action": "Design", "expected_phase": 2},
+  {"action": "Build", "expected_phase": 3},
+  {"action": "Collect", "expected_phase": 4},
+  {"action": "Process", "expected_phase": 5},
+  {"action": "Analyze", "expected_phase": 6},
+  {"action": "Disseminate", "expected_phase": 7},
+  {"action": "Evaluate", "expected_phase": 8}
+]

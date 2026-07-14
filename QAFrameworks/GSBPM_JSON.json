@@ -1,0 +1,740 @@
+{
+  "document_title": "Generic Statistical Business Process Model (GSBPM) - National Version 2024",
+  "organization": "General Authority for Statistics (GASTAT), Kingdom of Saudi Arabia",
+  "reference_alignment": "UNECE GSBPM Version 5.1 (January 2019)",
+  "table_of_contents": [
+    "First: Introduction",
+    "Second: Terms and Definitions",
+    "Third: Background / Glance",
+    "Fourth: GSBPM Objectives and Usage",
+    "Fifth: GSBPM Development Methodology",
+    "Sixth: GSBPM Structure",
+    "Seventh: Applicability",
+    "Eighth: Phases of statistical business",
+    "Ninth: Overarching Processes",
+    "Tenth: List of Acronyms"
+  ],
+  "sections": {
+    "first_introduction": {
+      "title": "First: Introduction",
+      "content": "Proceeding from GASTAT mission to provide updated, value-added, accurate, comprehensive and reliable statistical products and services based on the best international standards and practices; to take the lead in developing the statistical sector in support of decision-taking; and to realize its vision to be the most distinctive and innovative statistical reference in support of socio-economic growth of KSA, the GSBPM represents one of the key enablers to achieve this objective. GSBPM refers to the set of Processes and activities that statistical processes require in order for GASTAT statistical departments to provide high-quality, accurate, and complete statistics based on state-of-art worldwide best practices. The Model also serves as a means of organizing the statistical sector and shaping its operations as specified in Article 4 (2) of Council of Ministers Resolution No. 11 of 13 January 1437 AH on Approving the Organization of the General Authority for Statistics."
+    },
+    "second_terms_and_definitions": {
+      "title": "Second: Terms and Definitions",
+      "definitions": [
+        {
+          "term": "Authority",
+          "definition": "General Authority for Statistics."
+        },
+        {
+          "term": "Statistical Sector",
+          "definition": "The General Authority for Statistics being the central body responsible for the entire statistical activities. It also comprises the integrated matrix of all departments, units and statistical divisions from all sectors and institutions within the state."
+        },
+        {
+          "term": "The Model",
+          "definition": "The (National Version) of the Generic Statistical Business Process Model."
+        },
+        {
+          "term": "International Model",
+          "definition": "Version (5.1) of the Generic Statistical Business Process Model (GSBPM) published by the United Nations Economic Commission for Europe (UNECE) in January 2019."
+        },
+        {
+          "term": "Administrative Records",
+          "definition": "Statistical-related paper or electronic records in which data or information is documented at all other entities, as well as those related to community conditions and activities at large."
+        },
+        {
+          "term": "Statistical Product",
+          "definition": "A structured statistical activity based on a series of scientific phases that aims to provide reliable statistical data on certain community features, whether by sampling or deep inventory."
+        },
+        {
+          "term": "Statistical Assets",
+          "definition": "Statistical data and information owned by GASTAT."
+        },
+        {
+          "term": "Quality Portal",
+          "definition": "Monitoring the accuracy of statistical data published to the website."
+        },
+        {
+          "term": "Databases",
+          "definition": "Storing statistical data using software and computer systems."
+        },
+        {
+          "term": "Governance",
+          "definition": "A set of rules and processes for managing and monitoring projects, as well as for organizing relationships between relevant stakeholders."
+        },
+        {
+          "term": "Authorized Person",
+          "definition": "The final decision-maker according to the governance models adopted at GASTAT."
+        }
+      ]
+    },
+    "third_glance": {
+      "title": "Third: Glance",
+      "content": "GASTAT establish this version to be a national version that is highly compatible with the GSBPM (5.1) issued in January 2019 by the United Nations Economic Commission for Europe (UNECE). This national version is expected to witness further updates over the coming years to cope with the developments and models introduced by the High-Level Group for the Modernization of Official Statistics (HLG-MOS)."
+    },
+    "fourth_gsbpm_objectives_and_usage": {
+      "title": "Fourth: GSBPM Objectives and Usage",
+      "objectives": [
+        "Improve and standardize the statistical processes used in the creation of statistics within both GASTAT and the statistical sector.",
+        "Facilitate collaboration and coordination across departments engaged in the statistics generating processes.",
+        "Provide a framework for assessing the quality of the statistical process, as well as a mechanism to facilitate the standardization of operational standards to the greatest extent possible.",
+        "Enable the integration of international efforts on statistical metadata and data quality by providing a common framework and nomenclature.",
+        "Methodological criteria can be linked to the relevant phases or sub-processes and then classified and stored in a GSBPM-based structure.",
+        "Provide a tool to review and improve statistical classifications.",
+        "A starting point to develop processes aimed at deploying new products.",
+        "Enable governance of statistical activities and processes.",
+        "Create a professional and training resource for GASTAT's and the statistical sectors personnel.",
+        "Estimate the cost of different elements of the statistical process to determine the operational expenses, enhancing cost efficiency.",
+        "Measure system performance by identifying components that are inefficient, redundant, or need to be replaced, and identifying gaps.",
+        "Provide ongoing assessment and development tools.",
+        "Provide a tool for harmonizing processes associated with non-statistical data providers (such as administrative and geospatial data), facilitate communication between statisticians and experts from other areas and coordinate related terminology."
+      ]
+    },
+    "fifth_gsbpm_development_methodology": {
+      "title": "Fifth: GSBPM Development Methodology",
+      "key_factors": [
+        "The international GSBPM v. (5.1) in its entirety serves as a basis and a starting point.",
+        "Naming the phases in line with the international model.",
+        "Structural design of phases in line with the international model.",
+        "The 'phases' in the National Version, like the international version, are made up of 'sub-processes'.",
+        "The set of 'activities' under each sub-process in the international version was considered a third level in the National Version, with the inclusion of certain activities not found in the international version.",
+        "Consistency with the results of the UNECE 'GSBPM Tasks' work-group."
+      ]
+    },
+    "sixth_gsbpm_structure": {
+      "title": "Sixth: GSBPM Structure",
+      "structural_levels": {
+        "Level 0": "Statistical business processes.",
+        "Level 1": "The eight phases of the statistical business process.",
+        "Level 2": "The sub-processes within each phase.",
+        "Level 3": "Activity/activities within each sub-process (Provides more detail and clarification than the international version)."
+      },
+      "summary_metrics": {
+        "phases_count": 8,
+        "sub_processes_count": 44
+      }
+    },
+    "seventh_applicability": {
+      "title": "Seventh: Applicability",
+      "rules": [
+        "To produce a statistical product for the first time, all eight phases must be used.",
+        "Four phases are reviewed upon re-release of the statistical product: Fourth Phase (Collection), Fifth Phase (Processing), Sixth Phase (Analysis), Seventh Phase (Dissemination).",
+        "Each time a statistical product is produced, the number of reviews of the following phases should be determined: First Phase (Specify Needs), Second Phase (Design), Third Phase (Build).",
+        "Applies several overarching statistical processes throughout the eight phases (Quality, Metadata, and Data Management).",
+        "Applicable regardless of the data source (surveys, censuses, administrative registers, non-statistical, or mixed sources).",
+        "Phases can be applied sequentially or in parallel depending on the type of statistical product."
+      ]
+    },
+    "eighth_phases_and_sub_processes": {
+      "title": "Eighth: Phases of statistical business",
+      "phases": [
+        {
+          "phase_id": 1,
+          "phase_name": "Specify needs",
+          "description": "Understand and confirm statistical needs, and identify possible solutions.",
+          "triggers": [
+            "A need for new statistics is identified.",
+            "Amendments to (current) statistical product initiates a review."
+          ],
+          "sub_processes": [
+            {
+              "sub_process_id": "1.1",
+              "sub_process_name": "Identify needs",
+              "description": "Based on understanding customers needs for the statistical product and reviewing observations and feedbacks on current statistics.",
+              "activities": [
+                {"id": "1.1.1", "name": "Investigate and understand the specific statistical needs in order to consult with the customer."},
+                {"id": "1.1.2", "name": "Verify the background of the customers, the entity they represent and the reasons for the products demand or improvement if the product exists."},
+                {"id": "1.1.3", "name": "Identify the required statistics and objectives."},
+                {"id": "1.1.4", "name": "Identify priorities and challenges, and propose solutions to the customer."},
+                {"id": "1.1.5", "name": "Consider available statistical assets that might meet a customer's need and review international practices."},
+                {"id": "1.1.6", "name": "Provide action plans from evaluations of previous iterations of the process or from other processes."}
+              ]
+            },
+            {
+              "sub_process_id": "1.2",
+              "sub_process_name": "Consult and confirm needs",
+              "activities": [
+                {"id": "1.2.1", "name": "Reach out to customers and hold workshops and meetings necessary to gain a deep understanding of their needs."},
+                {"id": "1.2.2", "name": "Consult with customers to make sure that the actual need is understood and to know their proposals on meeting such need."},
+                {"id": "1.2.3", "name": "Clarify concepts that need to be measured from the customers' point of view, and ensure that they are consistent with existing statistical standards."}
+              ]
+            },
+            {
+              "sub_process_id": "1.3",
+              "sub_process_name": "Establish output objectives",
+              "activities": [
+                {"id": "1.3.1", "name": "Document detailed statistical needs identified during the 'Consult' phase."},
+                {"id": "1.3.2", "name": "Confirm statistical needs in writing by customers."},
+                {"id": "1.3.3", "name": "Agree with the customer on the preparation of the statistical need document, including output objectives, required products, time, quality, and expected constraints like legal frameworks."},
+                {"id": "1.3.4", "name": "Agree the suitability of the proposed outputs and their quality measures with users."}
+              ]
+            },
+            {
+              "sub_process_id": "1.4",
+              "sub_process_name": "Identify concepts",
+              "activities": [
+                {"id": "1.4.1", "name": "Identify and define concepts that will be measured (these concepts are the same as those identified by the customer)."},
+                {"id": "1.4.2", "name": "Align the required concepts with existing statistical standards whenever possible."},
+                {"id": "1.4.3", "name": "Choose concepts ideally from standard metadata."}
+              ]
+            },
+            {
+              "sub_process_id": "1.5",
+              "sub_process_name": "Check data availability",
+              "activities": [
+                {"id": "1.5.1", "name": "Research into availability of data and methodologies to help develop solutions that meet statistical needs."},
+                {"id": "1.5.2", "name": "Identify data sources that may fit in some way with statistical purposes."},
+                {"id": "1.5.3", "name": "Observe any restrictions or conditions regarding available data sources."},
+                {"id": "1.5.4", "name": "Coordinate with potential administrative data providers to discuss data availability and quality and assess division of responsibilities."},
+                {"id": "1.5.5", "name": "Check necessary ICT resources and formal agreements with data providers for accessing and sharing data."},
+                {"id": "1.5.6", "name": "Collect information about legal frameworks that affect the extent to which that data is used."},
+                {"id": "1.5.7", "name": "Consider the common practices of international statistical agencies, and other agencies that produce similar data."}
+              ]
+            },
+            {
+              "sub_process_id": "1.6",
+              "sub_process_name": "Prepare and submit business case",
+              "notes": [
+                "The level of detail in the business case needs to be commensurate with cost, complexity, risk, and importance.",
+                "At this sub-process, a 'go'/'no go' decision is made."
+              ],
+              "activities": [
+                {"id": "1.6.1", "name": "Conduct business cases before reasonable solution options can be proposed."},
+                {"id": "1.6.2", "name": "Propose initial solution options to the concerned GASTAT committees, including ways to fill gaps and identifying possible partnerships."},
+                {"id": "1.6.3", "name": "Prepare accurate cost calculations of possible solution options to assess their feasibility."},
+                {"id": "1.6.4", "name": "Support the business case by stating sufficient details regarding what will be produced, justification, cost, risks, and timing."}
+              ]
+            }
+          ]
+        },
+        {
+          "phase_id": 2,
+          "phase_name": "Design",
+          "description": "Design all subsequent sub-processes of the statistical process.",
+          "triggers": [
+            "Design a new product depending on the 'Specify Needs' phase.",
+            "Redesign the product for improvement and development based on the outputs of the Eighth Phase (Evaluate)."
+          ],
+          "sub_processes": [
+            {
+              "sub_process_id": "2.1",
+              "sub_process_name": "Design outputs",
+              "activities": [
+                {"id": "2.1.1", "name": "Processes governing access to any confidential outputs are designed here."},
+                {"id": "2.1.2", "name": "Outputs should be designed to follow existing standards wherever possible, leveraging historical metadata."},
+                {"id": "2.1.3", "name": "Outputs may also be designed in partnership with other interested bodies."},
+                {"id": "2.1.4", "name": "Identify mechanisms for providing access to detailed data through dissemination channels."},
+                {"id": "2.1.5", "name": "Identify the timing of the release."},
+                {"id": "2.1.6", "name": "Identify information security procedures."},
+                {"id": "2.1.7", "name": "Identify the quality metrics that are supposed to be disseminated."},
+                {"id": "2.1.8", "name": "Identify the statistical product promotion plan."}
+              ]
+            },
+            {
+              "sub_process_id": "2.2",
+              "sub_process_name": "Design variable descriptions",
+              "activities": [
+                {"id": "2.2.1", "name": "Identify and define variables to be used to measure specific phenomena, selecting them directly from or deriving them from existing metadata sets."},
+                {"id": "2.2.2", "name": "Define classifications, standards, and statistical frameworks through which statistical data is classified."}
+              ]
+            },
+            {
+              "sub_process_id": "2.3",
+              "sub_process_name": "Design collection",
+              "activities": [
+                {"id": "2.3.1", "name": "Define the method of data collection (online inquiries, file transfers, CAPI, CATI, CAWI, etc.) and design testing/validation plans."},
+                {"id": "2.3.2", "name": "Identify data collection tools and supporting materials (forms, questionnaires, interviewer instructions)."},
+                {"id": "2.3.3", "name": "Approve the data collection method and tools by the concerned bodies and GASTAT committees for implementation in Phase 4."}
+              ]
+            },
+            {
+              "sub_process_id": "2.4",
+              "sub_process_name": "Design frame and sample",
+              "activities": [
+                {"id": "2.4.1", "name": "Identify target statistical units for the statistical product."},
+                {"id": "2.4.2", "name": "Identify sampling units and analytical units."},
+                {"id": "2.4.3", "name": "Design the statistical frames plan to cover the target statistical community, describing how to combine shared administrative or census sources."},
+                {"id": "2.4.4", "name": "Design the sampling plan, identifying the most appropriate sampling methodologies to minimize respondent burden."}
+              ]
+            },
+            {
+              "sub_process_id": "2.5",
+              "sub_process_name": "Design processing and analysis",
+              "activities": [
+                {"id": "2.5.1", "name": "Design a data linkage and integration plan from multiple sources, including methods to control statistical disclosure."},
+                {"id": "2.5.2", "name": "Design data auditing and estimation processes, including optimal models to audit, estimate communities, and adjust weights."},
+                {"id": "2.5.3", "name": "Design data validation plan for coding and validation used to infer outputs, verifying data against expectations."}
+              ]
+            },
+            {
+              "sub_process_id": "2.6",
+              "sub_process_name": "Design production systems and workflow",
+              "activities": [
+                {"id": "2.6.1", "name": "Design process procedures and needs for statistical business from a high level down to a detailed level, exploring existing shared solutions first."},
+                {"id": "2.6.2", "name": "Design a plan to test, document, and release statistical procedures using default data tracks."},
+                {"id": "2.6.3", "name": "Assess the suitability of existing system solutions and address new requirements through GASTAT governance committees."}
+              ]
+            }
+          ]
+        },
+        {
+          "phase_id": 3,
+          "phase_name": "Build",
+          "description": "Build, organize, gather and test production solutions and systems so that they are ready for use in statistical implementation processes.",
+          "sub_processes": [
+            {
+              "sub_process_id": "3.1",
+              "sub_process_name": "Reuse or build collection instruments",
+              "activities": [
+                {"id": "3.1.1", "name": "Build collection instruments based on design specifications created during Phase 2."},
+                {"id": "3.1.2", "name": "Prepare and test the contents and functioning of the collection instrument (e.g. cognitive testing)."},
+                {"id": "3.1.3", "name": "Consider direct connection of collection instruments to a metadata system and capture paradata."}
+              ]
+            },
+            {
+              "sub_process_id": "3.2",
+              "sub_process_name": "Reuse or build processing and analysis components",
+              "activities": [
+                {"id": "3.2.1", "name": "Reuse existing components or build new components needed for 'Process' and 'Analyze' phases (dashboards, transformation functions, etc.)."}
+              ]
+            },
+            {
+              "sub_process_id": "3.3",
+              "sub_process_name": "Reuse or build dissemination components",
+              "activities": [
+                {"id": "3.3.1", "name": "Reuse or build new components to provide dissemination via web services, open data, maps, or individual access."}
+              ]
+            },
+            {
+              "sub_process_id": "3.4",
+              "sub_process_name": "Configure workflows",
+              "activities": [
+                {"id": "3.4.1", "name": "Configure and test workflow mechanisms and functions from data collection through to dissemination."},
+                {"id": "3.4.2", "name": "Modify workflow for a specific purpose, assembling workflows for different phases together."}
+              ]
+            },
+            {
+              "sub_process_id": "3.5",
+              "sub_process_name": "Test production systems",
+              "activities": [
+                {"id": "3.5.1", "name": "Test the assembled and newly configured services in the design phase, including technical testing and sign-off."},
+                {"id": "3.5.2", "name": "Confirm that existing routines from other statistical business processes are suitable for use."},
+                {"id": "3.5.3", "name": "Test interactions between assembled and configured services to ensure a coherent production solution."}
+              ]
+            },
+            {
+              "sub_process_id": "3.6",
+              "sub_process_name": "Test statistical business process",
+              "activities": [
+                {"id": "3.6.1", "name": "Manage a field test or pilot of the statistical business process, utilizing small-scale data collection, processing, and analysis."}
+              ]
+            },
+            {
+              "sub_process_id": "3.7",
+              "sub_process_name": "Finalize production systems",
+              "activities": [
+                {"id": "3.7.1", "name": "Put the assembled and configured processes into a production-ready environment, including producing technical documentation, user manuals, and training employees."}
+              ]
+            }
+          ]
+        },
+        {
+          "phase_id": 4,
+          "phase_name": "Collect",
+          "description": "Collect all necessary information (data, metadata, paradata) using different collection modes and load them into databases. Does not include data transformation.",
+          "sub_processes": [
+            {
+              "sub_process_id": "4.1",
+              "sub_process_name": "Create frame and select sample",
+              "activities": [
+                {"id": "4.1.1", "name": "Create collection process frame as defined in Phase 2, and validate/approve its use once established."},
+                {"id": "4.1.2", "name": "Select and approve the collection process sample. For administrative registers, frames are usually created directly from available data."},
+                {"id": "4.1.3", "name": "Verify readiness of selected sample, update provider contact/housing data, and process sampling reports."}
+              ]
+            },
+            {
+              "sub_process_id": "4.2",
+              "sub_process_name": "Set up collection",
+              "activities": [
+                {"id": "4.2.1", "name": "Prepare a collection strategy."},
+                {"id": "4.2.2", "name": "Identify workforce needs to meet project requirements."},
+                {"id": "4.2.3", "name": "Conduct nomination, training, and employment processes for the workforce."},
+                {"id": "4.2.4", "name": "Train collection staff."},
+                {"id": "4.2.5", "name": "Train systems using supervised machine learning techniques."},
+                {"id": "4.2.6", "name": "Ensure collection resources (laptops, apps, APIs) are available."},
+                {"id": "4.2.7", "name": "Agree on terms with any intermediate collection bodies."},
+                {"id": "4.2.8", "name": "Configure collection systems to request and receive data."},
+                {"id": "4.2.9", "name": "Ensure the security of data to be collected."},
+                {"id": "4.2.10", "name": "Prepare collection instruments (print questionnaires, pre-fill data, load software programs)."},
+                {"id": "4.2.11", "name": "Provide informational letters or brochures for respondents."},
+                {"id": "4.2.12", "name": "Translate materials into different languages spoken in the country."},
+                {"id": "4.2.13", "name": "(Non-Survey) Examine and evaluate requests for data."},
+                {"id": "4.2.14", "name": "(Non-Survey) Initiate contacts with organizations providing data and send introductory packages."},
+                {"id": "4.2.15", "name": "(Non-Survey) Check detailed file specs and metadata, and receive a test file to assess fitness for use."},
+                {"id": "4.2.16", "name": "(Non-Survey) Arrange secure channels for data transmission."}
+              ]
+            },
+            {
+              "sub_process_id": "4.3",
+              "sub_process_name": "Run collection",
+              "activities": [
+                {"id": "4.3.1", "name": "Request data by sending notifications/reminders to data providers in accordance with agreements."},
+                {"id": "4.3.2", "name": "Respond to and record queries received from data providers and collectors."},
+                {"id": "4.3.3", "name": "Receive data via agreed methods (CAPI, CATI, CAWI, etc.), perform geo-coding/classification, and monitor collection quality."},
+                {"id": "4.3.4", "name": "Load collected data and metadata into temporary or permanent databases."},
+                {"id": "4.3.5", "name": "Archive physical data collection tools (e.g. paper questionnaires) and apply automated archiving for digital tools."}
+              ]
+            },
+            {
+              "sub_process_id": "4.4",
+              "sub_process_name": "Finalize collection",
+              "notes": [
+                "The quality of the data provided is not verified in this process, as this is done in sub-process 5.3 (Review and validate)."
+              ],
+              "activities": [
+                {"id": "4.4.1", "name": "Review basic integrity of collected data from all channels using automated rules (e.g., format checks, avoiding impossible negative values)."},
+                {"id": "4.4.2", "name": "Monitor data collectors, address deviations found via desk checks, obtain missing data, and manage workforce performance."},
+                {"id": "4.4.3", "name": "Directly contact data providers to resolve deviations detected during desk checks and obtain missing data."},
+                {"id": "4.4.4", "name": "Adjust data integrity deviations not requiring follow-up, encode variables, and convert data to appropriate formats for shared databases."},
+                {"id": "4.4.5", "name": "Approve collected data to move forward to processing procedures and prepare collection standard reports."}
+              ]
+            }
+          ]
+        },
+        {
+          "phase_id": 5,
+          "phase_name": "Process",
+          "description": "Convert collected data into a set of statistical outputs for analysis and dissemination purposes.",
+          "notes": [
+            "Difference in validation: At the Process Phase, validation applies to data entered into models and used in output production. At the Analyze Phase, validation is made for post-processing outputs."
+          ],
+          "sub_processes": [
+            {
+              "sub_process_id": "5.1",
+              "sub_process_name": "Integrate data",
+              "notes": [
+                "Removing identifiers from datasets (Anonymizing data) is different from producing confidential outputs in sub-process 6.4 (Apply disclosure control), where the focus is on the produced output."
+              ],
+              "activities": [
+                {"id": "5.1.1", "name": "Extraction and compilation of data records from databases, combining geospatial data with statistical data."},
+                {"id": "5.1.2", "name": "Match or integrate multiple datasets via complete matching or statistical matching methods."},
+                {"id": "5.1.3", "name": "Prioritize data when two or more data sources contain conflicting data on the same variable based on predetermined rules."},
+                {"id": "5.1.4", "name": "Anonymize data by clearing all personal identifiers from datasets after all linking processes are complete."}
+              ]
+            },
+            {
+              "sub_process_id": "5.2",
+              "sub_process_name": "Classify and code",
+              "activities": [
+                {"id": "5.2.1", "name": "Automatic classification and coding of variable values using automated methods according to pre-determined systems."},
+                {"id": "5.2.2", "name": "Classify and code values not automatically classified using manual clerical methods, kept to a minimum."}
+              ]
+            },
+            {
+              "sub_process_id": "5.3",
+              "sub_process_name": "Review and validate",
+              "activities": [
+                {"id": "5.3.1", "name": "Detect and address missing inputs and outliers capable of automatic correction using mathematical rules or imputation solutions."},
+                {"id": "5.3.2", "name": "Automate the detection of significant outliers that must be flagged for manual clerical investigation."},
+                {"id": "5.3.3", "name": "Analyze and adjust complex outliers using investigative data analysis methods and statistical expertise via tables, graphs, or maps."}
+              ]
+            },
+            {
+              "sub_process_id": "5.4",
+              "sub_process_name": "Edit and impute",
+              "activities": [
+                {"id": "5.4.1", "name": "Identify appropriate methods to address outliers."},
+                {"id": "5.4.2", "name": "Apply methods in instances where quick addressing is not possible; leave data unchanged if traditional form dictates."},
+                {"id": "5.4.3", "name": "Document the causes of deviation according to previous phases (Design, Collect, or Run)."},
+                {"id": "5.4.4", "name": "Address outliers and flag them as changed."}
+              ]
+            },
+            {
+              "sub_process_id": "5.5",
+              "sub_process_name": "Derive new variables and units",
+              "activities": [
+                {"id": "5.5.1", "name": "Apply a set of estimation models designed in sub-process 2.6 to current data to create required outputs."},
+                {"id": "5.5.2", "name": "Extract new classes and units by aggregating or splitting data for collection or reporting units (e.g., deriving households from persons)."},
+                {"id": "5.5.3", "name": "Derive values for new variables necessary to aggregate required outputs by applying arithmetic formulae in the correct order."}
+              ]
+            },
+            {
+              "sub_process_id": "5.6",
+              "sub_process_name": "Calculate weights",
+              "activities": [
+                {"id": "5.6.1", "name": "Create weights for unit data records to gross-up data, making them representative of the target population based on population estimates."},
+                {"id": "5.6.2", "name": "Adjust for non-response in total enumerations."},
+                {"id": "5.6.3", "name": "Weight variables for adjustment and benchmarking indicators (such as known population totals)."}
+              ]
+            },
+            {
+              "sub_process_id": "5.7",
+              "sub_process_name": "Calculate aggregates",
+              "activities": [
+                {"id": "5.7.1", "name": "Produce gross-up data at micro, intermediate, or macro levels of detail."},
+                {"id": "5.7.2", "name": "Apply weights specified in the weight calculation stage."},
+                {"id": "5.7.3", "name": "Derive appropriate totals, sampling errors, time series, forecasts, averages, and dispersion parameters."}
+              ]
+            },
+            {
+              "sub_process_id": "5.8",
+              "sub_process_name": "Finalize data files",
+              "activities": [
+                {"id": "5.8.1", "name": "Load statistical outputs (data and metadata) to relevant output databases in appropriate analytical formats."},
+                {"id": "5.8.2", "name": "Manage preliminary versus final estimates under strong time pressures."},
+                {"id": "5.8.3", "name": "Validate statistical outputs after loading."}
+              ]
+            }
+          ]
+        },
+        {
+          "phase_id": 6,
+          "phase_name": "Analyze",
+          "description": "Detailed examination and validation of statistical outputs against expectations, preparing comments and content for dissemination.",
+          "sub_processes": [
+            {
+              "sub_process_id": "6.1",
+              "sub_process_name": "Prepare draft outputs",
+              "activities": [
+                {"id": "6.1.1", "name": "Collect factual information about the statistical scope by making the most of common databases available at GASTAT."},
+                {"id": "6.1.2", "name": "Prepare draft outputs from the calculation and loading processes in the previous Phase 5."}
+              ]
+            },
+            {
+              "sub_process_id": "6.2",
+              "sub_process_name": "Validate outputs",
+              "activities": [
+                {"id": "6.2.1", "name": "Detect and address outlier outputs automatically, check coverage/response rates, compare against previous cycles, check geospatial consistency, and perform macro editing."},
+                {"id": "6.2.2", "name": "Analyze outputs through statistical visual and clerical analyses (tables, graphs, maps) using internal and external data sources to assess success against expectations."},
+                {"id": "6.2.3", "name": "Address outlier outputs that differ from expectations, applying methods to ensure correctness or documenting justifications if left unchanged."}
+              ]
+            },
+            {
+              "sub_process_id": "6.3",
+              "sub_process_name": "Interpret and explain outputs",
+              "activities": [
+                {"id": "6.3.1", "name": "Confirm valid outputs for release and determine the level of dissemination according to rules and policies."},
+                {"id": "6.3.2", "name": "Prepare clarifications and comments to support data being released in the form of text, presentations, tables, graphs, or maps."},
+                {"id": "6.3.3", "name": "Prepare official credentials and summaries supporting the release of data using GASTAT approved forms."}
+              ]
+            },
+            {
+              "sub_process_id": "6.4",
+              "sub_process_name": "Apply disclosure control",
+              "activities": [
+                {"id": "6.4.1", "name": "Monitor and disclose confidential data using statistical analysis methods and presentation means."},
+                {"id": "6.4.2", "name": "Handle confidential data by applying automated or clerical control methods to suppress or perturb data prior to dissemination."}
+              ]
+            },
+            {
+              "sub_process_id": "6.5",
+              "sub_process_name": "Finalize outputs",
+              "activities": [
+                {"id": "6.5.1", "name": "Convene internal meetings between statisticians and specialized experts to discuss output quality and verify consistency."},
+                {"id": "6.5.2", "name": "Approve and translate statistical content prepared for release into English (including metadata and comments)."},
+                {"id": "6.5.3", "name": "Check data outputs with customers and beneficiaries for surveys carried out at their specific request."},
+                {"id": "6.5.4", "name": "Verify written approval of the authorized person and load final content to protected dissemination databases."}
+              ]
+            }
+          ]
+        },
+        {
+          "phase_id": 7,
+          "phase_name": "Disseminate",
+          "description": "Assembles, organizes and releases statistical products and content to customers.",
+          "sub_processes": [
+            {
+              "sub_process_id": "7.1",
+              "sub_process_name": "Update output systems",
+              "activities": [
+                {"id": "7.1.1", "name": "Format, prepare, and load data and metadata into public dissemination databases, ensuring they are properly linked."}
+              ]
+            },
+            {
+              "sub_process_id": "7.2",
+              "sub_process_name": "Produce dissemination products",
+              "notes": [
+                "Customized products are paid except for international requests.",
+                "Content should not be fixed by custom modifications at the dissemination phase itself, but should be modified on databases."
+              ],
+              "activities": [
+                {"id": "7.2.1", "name": "Assemble regular products made available to beneficiaries (data tables, time series, publications, graphs, etc.)."},
+                {"id": "7.2.2", "name": "Assemble customized products specifically designed to meet the needs of specific customers."},
+                {"id": "7.2.3", "name": "Prepare promotional materials and carry out advertising plans based on target audience studies."},
+                {"id": "7.2.4", "name": "Approve regular products for release, reviewing against GASTAT policies. Handle reassembly loops if not approved."}
+              ]
+            },
+            {
+              "sub_process_id": "7.3",
+              "sub_process_name": "Manage release of dissemination products",
+              "activities": [
+                {"id": "7.3.1", "name": "Export data to public dissemination databases, making it available for interactive web tools."},
+                {"id": "7.3.2", "name": "Brief relevant stakeholders and partners prior to release to lift data embargoes under secure conditions."},
+                {"id": "7.3.3", "name": "Publicly release products and services to customers according to the announced GASTAT Statistical Calendar."},
+                {"id": "7.3.4", "name": "Provide customers with post-release results, handling clarification requests and marketing the product."},
+                {"id": "7.3.5", "name": "Deal with media interviews, respond to media queries, and monitor/measure feedback."},
+                {"id": "7.3.6", "name": "Maintain and archive disseminated content successfully in accordance with overarching data management policies."}
+              ]
+            },
+            {
+              "sub_process_id": "7.4",
+              "sub_process_name": "Promote dissemination products",
+              "activities": [
+                {"id": "7.4.1", "name": "Use customer relationship management (CRM) tools to better target potential users of the products."},
+                {"id": "7.4.2", "name": "Use websites, wikis, and blogs to facilitate the process of communicating statistical information to users."}
+              ]
+            },
+            {
+              "sub_process_id": "7.5",
+              "sub_process_name": "Manage user support",
+              "activities": [
+                {"id": "7.5.1", "name": "Receive and regularly review customers' queries, questions, and access requests to provide input to quality management."},
+                {"id": "7.5.2", "name": "Respond to customers' queries shortly after release, record queries to support Phase 8, and handle customized requests through the Customer Relationship Department."}
+              ]
+            }
+          ]
+        },
+        {
+          "phase_id": 8,
+          "phase_name": "Evaluate",
+          "description": "Manages the evaluation of a specific instance of a statistical business process to identify improvements for quality assurance.",
+          "decision_points": [
+            "Determining whether future iterations should take place.",
+            "Determining if improvements should be implemented.",
+            "Deciding whether the next iteration should start from Specify Needs or a later phase (e.g., Collect)."
+          ],
+          "sub_processes": [
+            {
+              "sub_process_id": "8.1",
+              "sub_process_name": "Gather evaluation inputs",
+              "activities": [
+                {"id": "8.1.1", "name": "Design project success evaluation plan, identifying interested entities, criteria, timing, and methods for collecting inputs."},
+                {"id": "8.1.2", "name": "Gather quantitative metrics on individual processes and output quality (e.g., effects of imputation, relative standard errors)."},
+                {"id": "8.1.3", "name": "Gather qualitative feedback via user meetings, internal workshops, and textual comments from production staff, customers, and providers."}
+              ]
+            },
+            {
+              "sub_process_id": "8.2",
+              "sub_process_name": "Conduct evaluation",
+              "activities": [
+                {"id": "8.2.1", "name": "Analyze collected evaluation inputs and compare results with expected project targets."},
+                {"id": "8.2.2", "name": "Identify potential improvements to processes, methodologies, systems, personnel skills, standards, or frameworks."},
+                {"id": "8.2.3", "name": "Provide data quality instructions and resources to internal and external data providers to highlight mutual advantages."},
+                {"id": "8.2.4", "name": "Measure customer and statistical community satisfaction through direct contact, workshops, or specific questionnaires."},
+                {"id": "8.2.5", "name": "Measure customer use of exported statistical indicators and whether they meet user objectives."},
+                {"id": "8.2.6", "name": "Prepare a comprehensive evaluation report including recommendations, impact assessments, risk mitigation strategies, and an action plan."}
+              ]
+            },
+            {
+              "sub_process_id": "8.3",
+              "sub_process_name": "Agree an action plan",
+              "activities": [
+                {"id": "8.3.1", "name": "Present the proposed action plan to the authorized person for discussion, subsequent prioritization, and formal approval, including a tracking mechanism."}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ninth_overarching_processes": {
+      "title": "Ninth: Overarching Processes",
+      "categories": [
+        {
+          "name": "9.1 Quality Management",
+          "goal": "Understand and manage the quality of the statistical sources, processes, and products based on the ISO 9000-2015 standard definition.",
+          "framework_approach": "Employs a systematic 'Quality Loop' consisting of 4 elements: Plan, Run, Evaluate, Improve.",
+          "example_activities": [
+            "Setting quality criteria at each phase of the project.",
+            "Setting process quality targets and monitoring compliance.",
+            "Examining process metadata and quality indicators.",
+            "Identifying and assessing financial, employee benefit, and customer risks.",
+            "Implementing risk treatments to ensure fit-for-purpose quality.",
+            "Monitoring project action plan and budget.",
+            "Seeking and analyzing user feedback.",
+            "Reviewing processes and documenting lessons learned.",
+            "Internal or external auditing on the process.",
+            "Preparing workflow reports and adopting corrective actions."
+          ]
+        },
+        {
+          "name": "9.2 Metadata Management",
+          "goal": "Focuses on the creation/revision, updating, use, and archiving of statistical metadata across all phases of the process.",
+          "reference_standards": ["GAMSO (strategic level)", "GSIM (information objects framework)"],
+          "principles": {
+            "metadata_handling": [
+              "1. Statistical Business Process Model: Manage metadata with a focus on the overall process model.",
+              "2. Active not passive: Active metadata should drive other processes and actions to ensure accuracy.",
+              "3. Reuse: Reuse metadata where possible for statistical integration and efficiency.",
+              "4. Versions: Preserve history (old versions) of metadata."
+            ],
+            "metadata_authority": [
+              "1. Registration: Well-document workflows to ensure clear ownership, approval status, and date.",
+              "2. Single source: Ensure a single, authoritative registration authority exists for each element.",
+              "3. One entry/update: Minimize errors by entering once and updating in one place.",
+              "4. Standards variations: Tightly manage, approve, document, and make variations visible."
+            ],
+            "relationship_to_statistical_cycle": [
+              "1. Integrity: Make metadata-related work an integral part of business processes organization-wide.",
+              "2. Matching metadata: End-user metadata must match the metadata that drove the business process.",
+              "3. Describe flow: Describe metadata flow alongside data flow and business logic.",
+              "4. Capture at source: Capture metadata at their source, preferably automatically.",
+              "5. Exchange and use: Exchange metadata via standard exchange languages like XML to inform computers and humans."
+            ],
+            "users": [
+              "1. Identify users: Clear user identification for all metadata processes to ensure value creation.",
+              "2. Different formats: Provide different views and formats corresponding to diverse user needs and levels of detail.",
+              "3. Availability: Ensure metadata are readily available and useable contextually for internal/external users."
+            ]
+          }
+        },
+        {
+          "name": "9.3 Data Management",
+          "goal": "Ensure that data are appropriately used and usable throughout their entire lifecycle (collection, organization, use, protection, preservation, and disposal).",
+          "example_activities": [
+            "Establishing a governance structure and assigning data stewardship responsibilities.",
+            "Designing data structures, associated data sets, and data flows.",
+            "Identifying and administering repositories/databases to store data.",
+            "Documenting, registering, inventorying, and classifying data according to content/retention rules.",
+            "Determining retention periods of data and addressing risks/limits of institutional metadata archiving bases.",
+            "Securing data against unauthorized access and use.",
+            "Safeguarding data against technological change, physical media degradation, and corruption.",
+            "Performing periodic data integrity checks for accuracy and consistency over its lifecycle.",
+            "Performing disposition activities once the retention period has expired."
+          ]
+        },
+        {
+          "name": "Other Overarching Sub-elements",
+          "elements": [
+            {
+              "name": "Process Data Management",
+              "description": "Registering, systematizing, and using paradata/process data about the execution of the process to detect patterns and evaluate execution."
+            },
+            {
+              "name": "Knowledge Management",
+              "description": "Ensures that statistical business processes are repeatable, mainly through the maintenance of process documentation."
+            },
+            {
+              "name": "Resource Management",
+              "description": "Cross-process burden management, profiling, and management of contact information closely linked with statistical registers."
+            }
+          ]
+        }
+      ]
+    },
+    "tenth_list_of_acronyms": {
+      "title": "Tenth: List of Acronyms",
+      "acronyms": [
+        { "acronym": "GSBPM", "expanded": "Generic Statistical Business Process Model" },
+        { "acronym": "GAMSO", "expanded": "Generic Activity Model for Statistical Organizations" },
+        { "acronym": "GSIM", "expanded": "Generic Statistical Information Model" },
+        { "acronym": "GPS", "expanded": "Global Positioning System" },
+        { "acronym": "HLG-MOS", "expanded": "High-Level Group for the Modernization of Official Statistics" },
+        { "acronym": "ICT", "expanded": "Information and Communication Technology" },
+        { "acronym": "UNECE", "expanded": "United Nations Economic Commission for Europe" },
+        { "acronym": "CAPI", "expanded": "Computer-assisted personal interviews" },
+        { "acronym": "CATI", "expanded": "Computer-assisted telephone interviews" },
+        { "acronym": "CAWI", "expanded": "Computer-assisted Web Interviews" }
+      ]
+    }
+  }
+}
