@@ -1,6 +1,7 @@
 .env
 .venv
 db.sqlite3
-langgraph-checkpoints.sqlite3
+langgraph*.sqlite3*
 __pycache__/
 *.py[cod]
+models/

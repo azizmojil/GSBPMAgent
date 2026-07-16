@@ -3,6 +3,7 @@ import os
 from abc import ABC, abstractmethod
 
 import requests
+import threading
 
 
 class ModelProvider(ABC):
@@ -36,22 +37,31 @@ class OllamaProvider(ModelProvider):
 class LlamaCppProvider(ModelProvider):
     def __init__(self):
         from llama_cpp import Llama
-        self.model = Llama(model_path=os.environ["GGUF_MODEL_PATH"], verbose=False)
+        self.model = Llama(model_path=os.environ["GGUF_MODEL_PATH"], verbose=False, n_gpu_layers=-1, n_ctx=2048)
+        self.lock = threading.Lock()
 
     def generate_json(self, messages, schema):
-        prompt = json.dumps({"messages": messages, "response_schema": schema})
-        output = self.model(prompt, max_tokens=700, temperature=0)
-        usage = output.get("usage", {})
-        self.last_usage = {
-            "input_tokens": usage.get("prompt_tokens", 0),
-            "output_tokens": usage.get("completion_tokens", 0),
-        }
-        text = output["choices"][0]["text"]
-        start = text.find("{")
-        end = text.rfind("}")
-        if start != -1 and end != -1:
-            text = text[start:end+1]
-        return json.loads(text)
+        with self.lock:
+            output = self.model.create_chat_completion(
+                messages=messages,
+                response_format={
+                    "type": "json_object",
+                    "schema": schema,
+                },
+                temperature=0,
+                max_tokens=700,
+            )
+            usage = output.get("usage", {})
+            self.last_usage = {
+                "input_tokens": usage.get("prompt_tokens", 0),
+                "output_tokens": usage.get("completion_tokens", 0),
+            }
+            text = output["choices"][0]["message"]["content"]
+            start = text.find("{")
+            end = text.rfind("}")
+            if start != -1 and end != -1:
+                text = text[start:end+1]
+            return json.loads(text)
 
 
 class TransformersProvider(ModelProvider):

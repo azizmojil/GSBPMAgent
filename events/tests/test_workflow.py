@@ -36,7 +36,8 @@ class WorkflowTests(SimpleTestCase):
     def test_swarm_returns_structured_result_and_uses_provider(self):
         provider = StructuredProvider()
         swarm = GSBPMSwarm(provider=provider, checkpointer=InMemorySaver())
-        result = swarm.invoke(self.event())
+        res = swarm.invoke(self.event())
+        result = res["result"]
 
         self.assertEqual(result["phase"]["id"], 4)
         self.assertEqual(result["adherence_status"], "partial")
@@ -50,7 +51,8 @@ class WorkflowTests(SimpleTestCase):
 
     def test_high_impact_event_routes_to_human_review(self):
         swarm = GSBPMSwarm(provider=StructuredProvider(), checkpointer=InMemorySaver())
-        result = swarm.invoke(self.event("Publish dissemination product"))
+        res = swarm.invoke(self.event("Publish dissemination product"))
+        result = res["result"]
 
         self.assertTrue(result["review_required"])
         self.assertEqual(result["adherence_status"], "needs_human_review")
